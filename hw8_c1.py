@@ -6,7 +6,7 @@ class Rectangle:
         if width <= 0 or height <= 0:
           raise ValueError("width and height must be positive")
         self.width = width
-        self.height = height
+        self.height = height 
 
     # Calculate area
     def area(self):

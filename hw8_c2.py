@@ -7,7 +7,7 @@ class BankAccount:
         self.history = [("open", balance)]
 
     # Read-only balance property
-    @property
+    @property 
     def balance(self):
         return self._balance
 
