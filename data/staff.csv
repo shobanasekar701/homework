@@ -1,0 +1,7 @@
+emp_id,name,dept,salary 
+E001,Asha Kumar,Data,55000 
+E002,Ravi,Analytics,abc 
+E003,,Data,72000 
+E004,Arun,Platform,64000 
+E005,Priya,Data,-100 
+E006,Meena,Analytics,48000
